@@ -31,5 +31,5 @@
 </p>
 
 <p align="center">
-  <sub><i>Extraño a mi amor.</i></sub>
+  <sub><i>Te extraño a mi amor. :(</i></sub>
 </p>
