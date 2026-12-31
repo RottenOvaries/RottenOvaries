@@ -13,7 +13,7 @@
 <br>
 
 <p align="center">
-  <i>Me llamo Christopher, pero me puedes decir Chriss!!! Sí, con doble "s".</i>
+  <i>Holis, Me llamo Christopher, pero me puedes decir Chriss!!! Sí, con doble "s".</i>
 </p>
 
 <p align="center">
