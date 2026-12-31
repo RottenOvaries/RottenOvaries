@@ -22,6 +22,7 @@
 
 <p align="center">
   <i>Soy mayor de edad y soy un hombre transexual 🏳️‍⚧️, por ende me identifico con los pronombres "He/Him". : )</i>
+ <i>Es algo incómodo de mencionar pero realmente me hace feliz que me traten de esa forma ... </i>
 </p>
 
 <br>
